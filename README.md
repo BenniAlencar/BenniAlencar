@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="assets/banner_header.png" width="100%" alt="Benni Alencar — Sovereign AI Infrastructure & Local Cinema Engineering"/>
+
+<br/>
+
 # BENNI ALENCAR
 ### Principal AI Systems Architect · Founder @ [Benni OS](https://benni-os.net)
 
@@ -7,80 +11,98 @@
   <b>Zero-Trust Agent Governance · Claude Code Infrastructure · Local 4K AI Cinema & 120fps Video Engines</b>
 </p>
 
-[![Official Site](https://img.shields.io/badge/Official_Site-benni--os.net-00F0FF?style=for-the-badge&logo=firefox-browser&logoColor=black)](https://benni-os.net)
-[![DEV.to](https://img.shields.io/badge/DEV.to-47%2B_Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/bennialencar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-benni--alencar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benni-alencar/)
-[![Benni-OS Org](https://img.shields.io/badge/Org-Benni--OS-6E44FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Benni-OS)
-[![Runtime Security](https://img.shields.io/badge/Security-Zero_Trust_PreToolUse-00C853?style=for-the-badge&logo=securityscorecard&logoColor=white)](https://github.com/Benni-OS/claude-code-sovereign)
-
----
+[![Website](https://img.shields.io/badge/Portal-benni--os.net-00F0FF?style=for-the-badge&logo=firefox-browser&logoColor=black)](https://benni-os.net)
+[![DEV.to](https://img.shields.io/badge/DEV.to-47%2B_Deep--Dives-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/bennialencar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Benni_Alencar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benni-alencar/)
+[![Benni-OS](https://img.shields.io/badge/GitHub_Org-Benni--OS-6E44FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Benni-OS)
+[![PreToolUse](https://img.shields.io/badge/PreToolUse_P50-0.0046_ms-00C853?style=for-the-badge)](https://github.com/Benni-OS/claude-code-sovereign)
+[![4K Local](https://img.shields.io/badge/Local_4K-8GB_RTX_4060-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](#-private-studio--local-cinema-systems)
 
 </div>
 
-## Engineering Thesis
+---
 
-> *"Stochastic AI only becomes production-grade engineering when governed by deterministic protocols, cryptographic audit trails, and least-privilege capability boundaries."*
+## Visual Proof — Local 4K AI Cinema & 120fps Documentary Engines
 
-I architect **deterministic infrastructure for autonomous coding agents** and **high-efficiency local AI video engines**. My open-source work focuses on **Claude Code**, **Model Context Protocol (MCP)**, **Zero-Trust `PreToolUse` security**, and **CI/CD agent evaluation harnesses**, alongside private R&D in **8 GB–40 GB+ local 4K video synthesis** and **120fps GPU-accelerated motion pipelines**.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>H3-Apex Studio v2.5 RC</b><br/>
+      <sub>4K 10-bit <code>Rec.709</code> local synthesis on 8 GB RTX 4060 · Web NLE · Multi-Engine</sub><br/><br/>
+      <img src="assets/amazon_griffin_4k.gif" width="100%" alt="H3-Apex Studio 4K Showcase"/>
+    </td>
+    <td width="50%" align="center">
+      <b>YTMOS & Netflix 120fps Engine</b><br/>
+      <sub>Code-driven OSINT maps, 3TR kinetic tracking, Whisper <code>-42ms</code> & 48 kHz Foley</sub><br/><br/>
+      <img src="assets/netflix_cinema.gif" width="100%" alt="YTMOS Netflix 120fps Engine Showcase"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Flagship Open Source (`Benni-OS` & `BenniAlencar`)
+## System Topology — Two-Layer Sovereign Architecture
 
-### Claude Code & Agent Governance Suite ([`github.com/Benni-OS`](https://github.com/Benni-OS))
+```mermaid
+flowchart LR
+    subgraph AgentOS["1. Open-Source Agent & Claude Code Infrastructure (Benni-OS)"]
+        direction TB
+        SOV["claude-code-sovereign<br/>PreToolUse Firewall · 0.0046 ms P50"]
+        SWARM["claude-code-swarm<br/>File-Lock Arbiter · Zero Conflicts"]
+        EVAL["claude-code-eval<br/>CI/CD Policy Drift & Red-Team Harness"]
+        ROUTER["claude-code-router<br/>80/20 Local/Cloud FinOps Router"]
+        SDD["conductor-sdd + mcp-forge<br/>AST Indexing · FastAPI-Style MCP"]
+        SOV --> SWARM --> EVAL --> ROUTER --> SDD
+    end
 
-| Project | Role | Highlights |
+    subgraph MediaStudio["2. Private Studio & Local Video R&D (Closed Source)"]
+        direction TB
+        APEX["H3-Apex Studio v2.5 RC<br/>8GB–40GB+ Auto-Scaling · Web NLE · 4K Rec.709"]
+        YTMOS["YTMOS & Benni Video Engine<br/>60/120fps NVENC · GeoJSON OSINT · 48kHz Foley"]
+        APEX <--> YTMOS
+    end
+
+    AgentOS <--> MediaStudio
+```
+
+---
+
+## Measured Engineering Benchmarks
+
+| System | Scope | Verified Benchmark |
 | :--- | :--- | :--- |
-| [**`claude-code-sovereign`**](https://github.com/Benni-OS/claude-code-sovereign) | Zero-Trust `PreToolUse` Firewall | Sub-millisecond AST/regex policy gate (`0.0046 ms` P50), `$IFS`/subshell bypass blocking, `PostToolUse` quarantine, SQLite WAL + SHA-256 ledger |
-| [**`claude-code-swarm`**](https://github.com/Benni-OS/claude-code-swarm) | Multi-Agent File Lock Arbiter | Conflict-free parallel Claude Code workers with deterministic file ownership locks & merge arbitration |
-| [**`claude-code-eval`**](https://github.com/Benni-OS/claude-code-eval) | CI/CD Agent Eval Harness | Deterministic benchmarking for `CLAUDE.md` policy drift, AST symbol duplication, red-teaming, and MCP tool regressions |
-| [**`claude-code-router`**](https://github.com/Benni-OS/claude-code-router) | 80/20 FinOps Model Router | Local/cloud wire routing for cost-controlled inference across frontier and local models |
-| [**`conductor-sdd`**](https://github.com/Benni-OS/conductor-sdd) | Spec-Driven Development & AST | Structured specification, AST symbol indexing, and browser/workflow verification |
-
-### Core MCP & Security Infrastructure ([`github.com/BenniAlencar`](https://github.com/BenniAlencar))
-
-| Project | Role | Highlights |
-| :--- | :--- | :--- |
-| [**`mcp-forge`**](https://github.com/BenniAlencar/mcp-forge) | FastAPI-Style Python MCP Framework | Zero-boilerplate decorators, Pydantic typing, `stdio` & `SSE` transport |
-| [**`agent-cyber-sentinel`**](https://github.com/BenniAlencar/agent-cyber-sentinel) | Tier-0 Runtime Shield | Prompt-injection firewall, secret redaction, blast-radius isolation |
-| [**`reality-lock`**](https://github.com/BenniAlencar/reality-lock) | Anti-Hallucination State Ledger | Cryptographic checkpoints separating intent, plan, dispatch, and observed evidence |
-| [**`benni-nexus`**](https://github.com/BenniAlencar/benni-nexus) | Unified LLM Gateway | Semantic routing, failover, and token economy enforcement |
+| [**`claude-code-sovereign`**](https://github.com/Benni-OS/claude-code-sovereign) | Zero-Trust `PreToolUse` Gate | `0.0046 ms` P50 policy scan · `6.54 ms` full WAL + SHA-256 ledger · `27/27` tests |
+| [**`claude-code-swarm`**](https://github.com/Benni-OS/claude-code-swarm) | Multi-Agent File Lock Arbiter | Deterministic ownership locks & merge arbitration · `30/30` tests |
+| [**`claude-code-eval`**](https://github.com/Benni-OS/claude-code-eval) | CI/CD Agent Eval Harness | AST symbol drift + red-teaming fuzzer · `25/25` tests |
+| [**`claude-code-router`**](https://github.com/Benni-OS/claude-code-router) | 80/20 Model FinOps Router | Local/cloud wire routing & budget control · `33/33` tests |
+| **H3-Apex Studio (v2.5 RC)** | Private 4K AI Cinema Studio | `5,460.98 MB` peak VRAM on RTX 4060 8 GB · `2944×1280` 10-bit `Rec.709` · `39/39` tests |
+| **Benni Video Engine** | Private 120fps Motion Engine | `1080×1920` & `1920×1080` NVENC pipelines · `116/116` tests |
 
 ---
 
-## Private Studio & Local Video R&D
+## Core Open-Source Stack
 
-Beyond open-source agent tooling, I build closed-source local cinema and motion engines for creators and studios:
+### Agent Governance & Claude Code ([`github.com/Benni-OS`](https://github.com/Benni-OS))
+- [**`claude-code-sovereign`**](https://github.com/Benni-OS/claude-code-sovereign) — Zero-Trust `PreToolUse` & `PostToolUse` firewall blocking `$IFS`/subshell bypasses, `.env` exfiltration, and poisoned file reads.
+- [**`claude-code-swarm`**](https://github.com/Benni-OS/claude-code-swarm) — Parallel Claude Code orchestration with atomic file locks.
+- [**`claude-code-eval`**](https://github.com/Benni-OS/claude-code-eval) — Deterministic CI/CD benchmarking for `CLAUDE.md` policy drift and prompt-injection red-teaming.
+- [**`claude-code-router`**](https://github.com/Benni-OS/claude-code-router) — Hybrid local/frontier inference router built for predictable token economics.
+- [**`conductor-sdd`**](https://github.com/Benni-OS/conductor-sdd) — Spec-driven development, AST symbol diffing, and automated workflow verification.
 
-| System | Status | Capabilities |
-| :--- | :--- | :--- |
-| **H3-Apex Studio (v2.5 RC)** | Private Beta | Local 4K 10-bit `Rec.709` video generation & upscaling on consumer GPUs (universal `8 GB` to `40 GB+` VRAM auto-scaling), Web NLE timeline, multi-engine routing (`h3_prism`, `ltx25`, `wan22`, `longcat_avatar`), and Continuity Bible extend chaining |
-| **YTMOS & Benni Video Engine** | Private Production | `60/120fps` NVENC code-driven documentary, GeoJSON OSINT map, and kinetic motion engines with Whisper `-42ms` word-level alignment and `48 kHz` procedural Foley (`-14 LUFS`) |
-
----
-
-## Technical Writing & Publications
-
-I publish production deep-dives on agent security, evaluation harnesses, bitemporal memory graphs, and local AI pipelines:
-
-- **DEV.to:** [dev.to/bennialencar](https://dev.to/bennialencar) (47+ engineering articles on Claude Code, `PreToolUse` security, CI/CD evals, and FinOps)
-- **Official Hub:** [benni-os.net](https://benni-os.net)
+### MCP, Security & State Verification ([`github.com/BenniAlencar`](https://github.com/BenniAlencar))
+- [**`mcp-forge`**](https://github.com/BenniAlencar/mcp-forge) — FastAPI-style Python framework for `stdio` and `SSE` Model Context Protocol servers.
+- [**`agent-cyber-sentinel`**](https://github.com/BenniAlencar/agent-cyber-sentinel) — Tier-0 runtime prompt-injection firewall and automatic secret redactor.
+- [**`reality-lock`**](https://github.com/BenniAlencar/reality-lock) — Cryptographic state ledger enforcing separation of plan, dispatch, and observed evidence.
+- [**`benni-nexus`**](https://github.com/BenniAlencar/benni-nexus) — Unified LLM gateway with semantic routing and resilient failover.
 
 ---
 
-## Tech Stack
+## Writing & Connect
 
-- **Languages:** Python 3.12+, TypeScript, Go, Rust, SQL, Bash
-- **AI & Agent Infrastructure:** Claude Code Hooks & Subagents, Model Context Protocol (MCP), ComfyUI, PyTorch / CUDA, Faster-Whisper
-- **Video & Graphics:** OpenCV, FFmpeg / NVENC (`bt709`), Three.js / WebGL, DaVinci Resolve Scripting
-- **Systems & Observability:** FastAPI, SQLite WAL, Docker, Cloudflare Workers, Zero-Trust AST & Security Tooling
-
----
+- **Engineering Blog:** [benni-os.net](https://benni-os.net)
+- **DEV.to (47+ Articles):** [dev.to/bennialencar](https://dev.to/bennialencar)
+- **LinkedIn:** [linkedin.com/in/benni-alencar](https://www.linkedin.com/in/benni-alencar/)
 
 <div align="center">
-
-**Connect:** [benni-os.net](https://benni-os.net) · [LinkedIn](https://www.linkedin.com/in/benni-alencar/) · [DEV.to](https://dev.to/bennialencar) · [Benni-OS](https://github.com/Benni-OS)
-
-<sub>Benni Alencar · Sovereign AI Infrastructure & Local Cinema Engineering</sub>
-
+  <img src="assets/banner_footer.png" width="100%" alt="Benni Alencar Footer"/>
 </div>
