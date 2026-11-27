@@ -1,153 +1,86 @@
 <div align="center">
 
-# ⚡ BENNI ALENCAR
-### Chief AI Systems Architect & Founder @ [Benni OS](https://benni-os.net)
+# BENNI ALENCAR
+### Principal AI Systems Architect · Founder @ [Benni OS](https://benni-os.net)
 
 <p align="center">
-  <b>Pioneering Model Context Protocol (MCP) Infrastructure • Autonomous Multi-Agent Systems • Zero-Trust Agent Security</b>
+  <b>Zero-Trust Agent Governance · Claude Code Infrastructure · Local 4K AI Cinema & 120fps Video Engines</b>
 </p>
 
-[![Website](https://img.shields.io/badge/Official_Site-benni--os.net-00F0FF?style=for-the-badge&logo=firefox-browser&logoColor=black)](https://benni-os.net)
+[![Official Site](https://img.shields.io/badge/Official_Site-benni--os.net-00F0FF?style=for-the-badge&logo=firefox-browser&logoColor=black)](https://benni-os.net)
+[![DEV.to](https://img.shields.io/badge/DEV.to-47%2B_Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/bennialencar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-benni--alencar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benni-alencar/)
-[![GitHub](https://img.shields.io/badge/GitHub-BenniAlencar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BenniAlencar)
-[![MCP Protocol](https://img.shields.io/badge/Protocol-Model_Context_Protocol-6E44FF?style=for-the-badge&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io)
-[![Runtime Security](https://img.shields.io/badge/Security-Tier--0_Zero_Trust-00FF66?style=for-the-badge&logo=securityscorecard&logoColor=black)](https://github.com/BenniAlencar/agent-cyber-sentinel)
+[![Benni-OS Org](https://img.shields.io/badge/Org-Benni--OS-6E44FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Benni-OS)
+[![Runtime Security](https://img.shields.io/badge/Security-Zero_Trust_PreToolUse-00C853?style=for-the-badge&logo=securityscorecard&logoColor=white)](https://github.com/Benni-OS/claude-code-sovereign)
 
 ---
 
 </div>
 
-## 🌐 Engineering Creed & Architecture Vision
+## Engineering Thesis
 
-> *"A IA estocástica só se torna útil para a engenharia quando governada por protocolos determinísticos, auditoria criptográfica e isolamento de privilégio mínimo."*
+> *"Stochastic AI only becomes production-grade engineering when governed by deterministic protocols, cryptographic audit trails, and least-privilege capability boundaries."*
 
-Eu projeto e construo a infraestrutura soberana necessária para que **agentes autônomos de IA**, **gateways MCP** e **sistemas distribuídos** operem em ambientes corporativos de missão crítica sem alucinações, sem vazamento de segredos e com rastreabilidade total.
-
-Criador do ecossistema **Benni Master OS v9.4**, um arcabouço unificado de governança, memória persistente, roteamento de inferência e orquestração de enxames de agentes com mais de 20 subsistemas integrados.
+I architect **deterministic infrastructure for autonomous coding agents** and **high-efficiency local AI video engines**. My open-source work focuses on **Claude Code**, **Model Context Protocol (MCP)**, **Zero-Trust `PreToolUse` security**, and **CI/CD agent evaluation harnesses**, alongside private R&D in **8 GB–40 GB+ local 4K video synthesis** and **120fps GPU-accelerated motion pipelines**.
 
 ---
 
-## 🏛️ System Topology: Benni Master OS Stack
+## Flagship Open Source (`Benni-OS` & `BenniAlencar`)
 
-Abaixo está a topologia arquitetural que governa a comunicação entre modelos de fronteira, runtimes MCP e camadas de execução autônoma:
+### Claude Code & Agent Governance Suite ([`github.com/Benni-OS`](https://github.com/Benni-OS))
 
-```mermaid
-graph TD
-    subgraph Foundation["1. Foundation Compute & Routing"]
-        LLMs["Frontier Models (Claude 3.7 / GPT-4.5 / Gemini 2.0 / DeepSeek / Ollama)"]
-        Nexus["⚡ Benni Nexus (Smart Latency & Token Economy Router)"]
-        LLMs <--> Nexus
-    end
+| Project | Role | Highlights |
+| :--- | :--- | :--- |
+| [**`claude-code-sovereign`**](https://github.com/Benni-OS/claude-code-sovereign) | Zero-Trust `PreToolUse` Firewall | Sub-millisecond AST/regex policy gate (`0.0046 ms` P50), `$IFS`/subshell bypass blocking, `PostToolUse` quarantine, SQLite WAL + SHA-256 ledger |
+| [**`claude-code-swarm`**](https://github.com/Benni-OS/claude-code-swarm) | Multi-Agent File Lock Arbiter | Conflict-free parallel Claude Code workers with deterministic file ownership locks & merge arbitration |
+| [**`claude-code-eval`**](https://github.com/Benni-OS/claude-code-eval) | CI/CD Agent Eval Harness | Deterministic benchmarking for `CLAUDE.md` policy drift, AST symbol duplication, red-teaming, and MCP tool regressions |
+| [**`claude-code-router`**](https://github.com/Benni-OS/claude-code-router) | 80/20 FinOps Model Router | Local/cloud wire routing for cost-controlled inference across frontier and local models |
+| [**`conductor-sdd`**](https://github.com/Benni-OS/conductor-sdd) | Spec-Driven Development & AST | Structured specification, AST symbol indexing, and browser/workflow verification |
 
-    subgraph Governance["2. Zero-Trust Security & State Verification"]
-        Sentinel["🛡️ Agent Cyber Sentinel (AST Prompt Injection Firewall & Secret Redactor)"]
-        RealityLock["🔒 Reality Lock Protocol (Cryptographic State & Anti-Hallucination Ledger)"]
-        Nexus --> Sentinel
-        Sentinel --> RealityLock
-    end
+### Core MCP & Security Infrastructure ([`github.com/BenniAlencar`](https://github.com/BenniAlencar))
 
-    subgraph MCP_Infrastructure["3. Model Context Protocol (MCP) Fabric"]
-        MCPForge["⚡ mcp-forge (FastAPI-Style Python MCP Server Framework)"]
-        Gateways["Universal Stdio & SSE MCP Gateways"]
-        RealityLock --> MCPForge
-        MCPForge <--> Gateways
-    end
-
-    subgraph Autonomous_Execution["4. Production Agent Swarms & Tool Execution"]
-        Agents["Autonomous Multi-Agent Swarms (JARVAS-2 / Operator Engine)"]
-        Tools["Enterprise Tooling / Databases / APIs / Local Runtimes"]
-        Gateways <--> Agents
-        Agents <--> Tools
-    end
-```
+| Project | Role | Highlights |
+| :--- | :--- | :--- |
+| [**`mcp-forge`**](https://github.com/BenniAlencar/mcp-forge) | FastAPI-Style Python MCP Framework | Zero-boilerplate decorators, Pydantic typing, `stdio` & `SSE` transport |
+| [**`agent-cyber-sentinel`**](https://github.com/BenniAlencar/agent-cyber-sentinel) | Tier-0 Runtime Shield | Prompt-injection firewall, secret redaction, blast-radius isolation |
+| [**`reality-lock`**](https://github.com/BenniAlencar/reality-lock) | Anti-Hallucination State Ledger | Cryptographic checkpoints separating intent, plan, dispatch, and observed evidence |
+| [**`benni-nexus`**](https://github.com/BenniAlencar/benni-nexus) | Unified LLM Gateway | Semantic routing, failover, and token economy enforcement |
 
 ---
 
-## 🚀 Flagship Open Source Projects
+## Private Studio & Local Video R&D
 
-### 1. [`mcp-forge`](https://github.com/BenniAlencar/mcp-forge)
-> **The FastAPI-style Python framework for high-throughput Model Context Protocol (MCP) servers.**
+Beyond open-source agent tooling, I build closed-source local cinema and motion engines for creators and studios:
 
-* **Zero-Boilerplate Server Definition**: Crie servidores MCP completos com decorators intuitivos, tipagem Pydantic nativa e injeção automática de contexto.
-* **Auto-Negotiation**: Suporte transparente a transporte bidirecional `stdio` e `SSE` (Server-Sent Events).
-* **Sub-Millisecond Routing**: Despacho de ferramentas otimizado com validação de payload em tempo de compilação.
-* **SDK Compatibility**: 100% interoperável com Claude Desktop, Cursor, Windsurf, Antigravity e harnesses empresariais.
-
-```python
-from mcp_forge import FastMCP
-
-app = FastMCP(name="EnterpriseDataGateway", version="1.0.0")
-
-@app.tool()
-async def query_secure_ledger(tenant_id: str, query: str) -> dict:
-    """Consulta dados corporativos isolados por tenant com verificação de integridade."""
-    return await database.fetch(tenant_id, query)
-
-if __name__ == "__main__":
-    app.run(transport="stdio")
-```
+| System | Status | Capabilities |
+| :--- | :--- | :--- |
+| **H3-Apex Studio (v2.5 RC)** | Private Beta | Local 4K 10-bit `Rec.709` video generation & upscaling on consumer GPUs (universal `8 GB` to `40 GB+` VRAM auto-scaling), Web NLE timeline, multi-engine routing (`h3_prism`, `ltx25`, `wan22`, `longcat_avatar`), and Continuity Bible extend chaining |
+| **YTMOS & Benni Video Engine** | Private Production | `60/120fps` NVENC code-driven documentary, GeoJSON OSINT map, and kinetic motion engines with Whisper `-42ms` word-level alignment and `48 kHz` procedural Foley (`-14 LUFS`) |
 
 ---
 
-### 2. [`agent-cyber-sentinel`](https://github.com/BenniAlencar/agent-cyber-sentinel)
-> **Tier-0 Zero-Trust runtime security shield, prompt injection firewall & secret redactor para agentes de IA.**
+## Technical Writing & Publications
 
-* **Defense in Depth (POD-9)**: 9 camadas de defesa cobrindo desde sanitização de prompt até sandbox de ferramentas.
-* **Anti-Prompt-Injection Engine**: Detecção semântica e baseada em AST de injeções diretas e indiretas (jailbreaks, indirect payload delivery).
-* **Automatic Secret Redaction**: Ofuscação de chaves de API, credenciais AWS/GCP, tokens JWT e PII antes do envio a qualquer LLM externo.
-* **Blast Radius Limiter**: Restrições estritas de syscall e isolamento de ambiente para agentes com permissão de execução de código.
+I publish production deep-dives on agent security, evaluation harnesses, bitemporal memory graphs, and local AI pipelines:
 
----
-
-### 3. [`reality-lock`](https://github.com/BenniAlencar/reality-lock)
-> **Deterministic state preservation & anti-hallucination ledger protocol for agentic workflows.**
-
-* **Reconciliação Tríplice**: Separação estrita entre *Intenção*, *Plano*, *Despacho* e *Evidência Observada*.
-* **Hash Audit Trail**: Checkpoints atômicos criptográficos que garantem rollback imediato se um agente divergir do objetivo.
-* **Formal Verification**: Garante que uma tarefa só seja dada como concluída mediante teste ou evidência verificada por probe independente.
+- **DEV.to:** [dev.to/bennialencar](https://dev.to/bennialencar) (47+ engineering articles on Claude Code, `PreToolUse` security, CI/CD evals, and FinOps)
+- **Official Hub:** [benni-os.net](https://benni-os.net)
 
 ---
 
-### 4. [`benni-nexus`](https://github.com/BenniAlencar/benni-nexus)
-> **Unified LLM Gateway com roteamento semântico, failover resiliente e economia de tokens.**
+## Tech Stack
 
-* **Hybrid AI Topology**: Roteamento dinâmico entre modelos de fronteira na nuvem e modelos locais (Ollama / vLLM / llama.cpp).
-* **Cost & Token Economics**: Auditoria de custo por token, compressão de contexto e fallbacks automáticos em caso de rate limit ou timeout.
-
----
-
-## 🗄️ O Ecossistema Benni OS em Números
-
-| Camada | Repositórios / Módulos Chave | Status | Propósito |
-| :--- | :--- | :--- | :--- |
-| **MCP Infrastructure** | `mcp-forge`, `benni-content-engine`, `operator-gateway` | 🟢 Ativo / Produção | Conexão de ferramentas e protocolos abertos |
-| **Security & Safety** | `agent-cyber-sentinel`, `reality-lock` | 🟢 Tier-0 Hardened | Blindagem contra jailbreaks e alucinações |
-| **Inference & Routing** | `benni-nexus`, `token-economy-bridge` | 🟢 Ativo | Otimização de latência, custo e privacidade |
-| **Agent Swarm OS** | `Benni Master OS v9.4`, `JARVAS-2`, `Control Plane` | 🟢 Ativo | Runtimes de agentes determinísticos e orquestração |
-| **Education & B2B** | `Modo Operador`, `autonomous-funnel-system` | 🟢 Em Escala | Capacitação e automação aplicada para empresas |
+- **Languages:** Python 3.12+, TypeScript, Go, Rust, SQL, Bash
+- **AI & Agent Infrastructure:** Claude Code Hooks & Subagents, Model Context Protocol (MCP), ComfyUI, PyTorch / CUDA, Faster-Whisper
+- **Video & Graphics:** OpenCV, FFmpeg / NVENC (`bt709`), Three.js / WebGL, DaVinci Resolve Scripting
+- **Systems & Observability:** FastAPI, SQLite WAL, Docker, Cloudflare Workers, Zero-Trust AST & Security Tooling
 
 ---
-
-## 🛠️ Tech Stack & Engineering Core
-
-<div align="left">
-
-* **Linguagens**: Python 3.11+, TypeScript, Go, Rust, Bash, SQL
-* **AI & Agent Frameworks**: Model Context Protocol (MCP), LangGraph, Custom Deterministic Runtimes, PydanticAI
-* **Backend & Systems**: FastAPI, AsyncIO, Docker, Linux Kernel Namespaces, PostgreSQL, Redis, Cloudflare Workers
-* **Security & Observability**: OpenTelemetry, Zero-Trust Architecture, AST Parsers, Cryptographic Hashing, Vault
-
-</div>
-
----
-
-## 📬 Conecte-se & Colaboração
-
-* 🌍 **Website & Blog Técnico:** [benni-os.net](https://benni-os.net)
-* 💼 **LinkedIn Profissional:** [linkedin.com/in/benni-alencar](https://www.linkedin.com/in/benni-alencar/)
-* 🐙 **GitHub Oficial:** [@BenniAlencar](https://github.com/BenniAlencar)
-* 📧 **Contato Executivo / Parcerias:** contato através de [benni-os.net](https://benni-os.net) ou LinkedIn
 
 <div align="center">
-  <sub>Benni Alencar • Benni OS • Sovereign AI Infrastructure • Built with Determinism.</sub>
+
+**Connect:** [benni-os.net](https://benni-os.net) · [LinkedIn](https://www.linkedin.com/in/benni-alencar/) · [DEV.to](https://dev.to/bennialencar) · [Benni-OS](https://github.com/Benni-OS)
+
+<sub>Benni Alencar · Sovereign AI Infrastructure & Local Cinema Engineering</sub>
+
 </div>
